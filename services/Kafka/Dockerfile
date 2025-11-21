@@ -1,5 +1,5 @@
 # use latest Kafka image from Bitnami
-FROM bitnami/kafka:latest
+FROM soldevelo/kafka:latest
 
 # Kafka Environment Variables
 # Kafka broker ID
